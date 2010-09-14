@@ -1,2 +1,12 @@
 Welcome to the PennyPostTB wiki!
 "Help for TourtiousGit":http://wiki.github.com/multitheftauto/multitheftauto/
+
+How to autodetect java path, without user interaction?
+
+What happens when you dont tick the "use java" box.
+
+Ubuntu 10.04 OpenJDK path:
+/usr/lib/jvm/java-6-openjdk/jre/bin/java
+
+Win7 Sun Java path:
+C:\Program Files\Java\jre6\bin\java.exe 
