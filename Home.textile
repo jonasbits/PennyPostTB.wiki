@@ -10,3 +10,6 @@ Ubuntu 10.04 OpenJDK path:
 
 Win7 Sun Java path:
 C:\Program Files\Java\jre6\bin\java.exe 
+
+OSX 10.5 Leopard java path:
+/Library/Java/Home/bin/java
