@@ -1,6 +1,8 @@
 Welcome to the PennyPostTB wiki!
 
 Download "PennyPostTB version 1.5":https://dl.dropboxusercontent.com/u/650627/PennyPostTb15.xpi
+and click "Install Add-on From File"
+!https://dl.dropboxusercontent.com/u/650627/thunderbird_install_xpi_from_file.png(install from file)!
 
 autodetect of ppost.jar is somewhat broken, here is the location:
 
