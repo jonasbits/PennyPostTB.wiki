@@ -19,7 +19,7 @@ What happens when you dont tick the "use java" box.
 Ubuntu 10.04 OpenJDK path:
 /usr/lib/jvm/java-6-openjdk/jre/bin/java
 
-Win7 Sun Java path:
+Win7 Oracle Java path:
 C:\Program Files\Java\jre7\bin\java.exe 
 
 OSX 10.5 Leopard java path:
