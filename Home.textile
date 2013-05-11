@@ -1,8 +1,13 @@
 Welcome to the PennyPostTB wiki!
 "Help for TourtiousGit":http://wiki.github.com/multitheftauto/multitheftauto/
 
-autodetect of ppost.jar is broken:
+autodetect of ppost.jar is broken, here is the location:
+
+OSX: 
 /Users/NAME/Library/Thunderbird/Profiles/PROFILE.default/extensions/{3748ced8-ae28-48ac-a954-4bff3360f72c}/lib/ppost.jar
+
+Win7:
+C:\Users\NAME\AppData\Roaming\Thunderbird\Profiles\PROFILE.default\extensions\{3748ced8-ae28-48ac-a954-4bff3360f72c}\lib\ppost.jar
 
 
 
