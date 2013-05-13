@@ -34,5 +34,6 @@ Win7 Oracle Java path:
 *Apple*
 OSX 10.5 Leopard java path:
 * /Library/Java/Home/bin/java
+
 OSX 10.7 Lion java path if installed Oracles JRE:
 * /Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home/bin/java
