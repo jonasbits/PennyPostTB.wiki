@@ -1,0 +1,1 @@
+Please donate to this bitcoin address [1JhsdtAC8K55P2z1aco8GLeBnEB6AjoQZN](bitcoin://1JhsdtAC8K55P2z1aco8GLeBnEB6AjoQZN) if you like this project.
